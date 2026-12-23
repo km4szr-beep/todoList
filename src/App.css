@@ -1,0 +1,109 @@
+/* Steampunk colors: dark wood, brass and copper */
+:root {
+  --bg: #1c1410;
+  --text: #d9c7a3;
+  --text-h: #e8b04b;
+  --border: #5c4326;
+  --accent: #c8742f;
+  --sans: Georgia, serif;
+  --heading: Georgia, serif;
+  color-scheme: dark;
+}
+
+/* Page layout */
+.App {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 16px;
+  text-align: left;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Page links */
+nav {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+/* Brass-edged panel around each phase and the About page */
+.phase,
+.info {
+  background: #2a1d14;
+  border: 2px solid #8a6428;
+  border-radius: 8px;
+  padding: 0 16px 16px;
+  margin-top: 24px;
+}
+
+/* One task per row */
+.phase ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Task text on the left, Delete button on the right */
+.phase li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Phase headings */
+.phase h3 {
+  margin-top: 16px;
+  color: var(--text-h);
+}
+
+/* Buttons that look like brass */
+button {
+  background: linear-gradient(#d9a441, #8f6428);
+  color: #1c1410;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Buttons brighten when the mouse is over them */
+button:hover {
+  background: #e8b04b;
+}
+
+/* Link color */
+nav a {
+  color: var(--text-h);
+}
+
+/* Lines up the add-task form. */
+form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Keeps the dropdown inside the screen on phones */
+form select {
+  max-width: 100%;
+}
+
+/* Gate tasks stand out */
+.phase .gate {
+  border-left: 4px solid var(--accent);
+  padding-left: 12px;
+  font-weight: bold;
+}
+
+/* Finished tasks are crossed off */
+.done {
+  text-decoration: line-through;
+}
+
+/* Space above each question on the About page */
+.info h2 {
+  margin-top: 16px;
+}
